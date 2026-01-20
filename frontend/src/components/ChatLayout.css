@@ -1,0 +1,60 @@
+/* ChatLayout.css */
+
+.chat-layout {
+    display: flex;
+    height: 100%;
+    flex: 1;
+}
+
+.chat-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: var(--chat-bg);
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAABmJLR0QA/wD/AP+gvaeTAAAEsElEQVR4nO3dW5LiMAwF0Mz+N01vgN6A7r8TZiqqEAkJffguzmIqM99HsnSpjb0GIP/pY/cCAN8EAQUBBQEFAQUBBQEFAQUBBQEFAQUBBQEFAQUBBQEFAQUBBQEFAQUBBUEyW+b6f987nK7mEJhMQLK3y2bGu68Pf1+P0UvdS4ryMvbqJ7N0XWUO6YAu3+76dIAMQJd4mL+Yt0HuPv4ZfBUCzPhmHyYS35LBMQBdpmb+l7MjxrzqRpwBJQwHkMF/8p/NjpjQoswodl1mFnuNdzd5HvMwf5H2CGtGd+Zy5wr5fL/n98D+N28DyAiS+n7tEHIPYIfJPEy/c2FeB5Aa/0vx/dohNT4YAJm/zBz+FkP+zOh/9vP3Dn0K8jQM+RNjXnXt/fhnn4dAJhDgBTLif4lJPYwnO4h5GUB6IJvnIYD5zOh/9vMPF0Ie5uXZkKc7I+av0x5h7Qhp9nLnCPl8v+f3wL7kbB4Gk4nP93x8NOYm7x1t5v8jpmUASeov3Oex+wrJ/GXm8LcY8mdG/7Of/1z7FAJ5GIb8iTGvuvZ+/LPPQyATCPACGfG/xKQexhMdxLwMID2QzfMQwHxm9D/7+YcLIQ/z8mzI050R89dpj7B2hDR7uXOEfL7f83tgX3I2D4PJxOd7Pj4ac5P3jjbz/xHTMoAk9Rfu89h9hWT+MnP4Wwz5M6P/2c9/rn0KgTwMQ/7EmFddez/+2echEAgEeIGM+F9iUg/jyQ5iXgaQHsjmeQhgPjP6n/38w4WQh3l5NuTpzoj567RHWDNC2r3cOUI+3+/5PbAvOZuHwWTi8z0fH425yXtHm/n/iGkZQJL6C/d57L5CMn+ZOfwthvyZ0f/s5z/XPoVAHoYhf2LMq669H//s8xAIBAK8QEb8LzGph/FkBzEvA0gPZPM8BDCfGf3Pfv7hQsjDvDwb8nRnxPx12iOsGSHtXu4cIZ/v9/we2JeczMNgMvH5no+PxtzkPaPNfH/EtAwgKf2F+zx2XyGZv8wc/hZD/szof/bzn2ufQiAPw5A/MeZV196Pf/Z5CAQCgV4gI/6XmNTDeLKDmJcBpAeyeR4CmM+M/me8/8OFkId5eTbk6c6I+eu0R1gzQtq93DlCPt/v+T2wLzmbh8Fk4vM9Hx+Nucl7R5v5/4hpGUAS+gv3eey+QjJ/mTn8LYb8mdH/7Oc/1z6FQB6GIX9izKuuvR//7PMQCAQCvUBG/C8xqYfxZAcxLwNID2TzPAQwnxn9z3j/hwshD/PybMjTnRHz12mPsGaEtHu5c4R8vt/ze2BfcjYPg8nE53s+Phpzk/eONvP/EdMygCT0F+7z2H2FZP4yc/hbDPkzo//Zz3+ufQqBPAxD/sSYV117P/7Z5yEQCAR6gYz4X2JSD+PJDmJeBpAeyOZ5CGA+M/qf8f4PF0Ie5uXZkKc7I+av0x5hzQhp93LnCPl8v+f3wL7kbB4Gk4nP93x8NOYm7x1t5v8jpmUASeoH");
+    background-size: 412px 749px;
+    background-position: center;
+}
+
+.no-chat-selected {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--panel-bg);
+    border-bottom: 6px solid var(--primary);
+}
+
+.no-chat-content {
+    text-align: center;
+    max-width: 500px;
+    padding: 40px;
+}
+
+.no-chat-icon {
+    width: 320px;
+    height: 188px;
+    margin-bottom: 32px;
+    opacity: 0.9;
+}
+
+.no-chat-content h2 {
+    font-size: 32px;
+    font-weight: 300;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.no-chat-content p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.no-chat-content .encrypted {
+    font-size: 13px;
+    color: var(--text-muted);
+    padding-top: 24px;
+    border-top: 1px solid var(--border-color);
+}

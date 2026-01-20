@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "jsx": "react-native",
+        "lib": [
+            "ES2020"
+        ],
+        "moduleResolution": "node",
+        "target": "ESNext",
+        "module": "ESNext",
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "resolveJsonModule": true,
+        "baseUrl": "./",
+        "paths": {
+            "@/*": [
+                "src/*"
+            ]
+        }
+    },
+    "extends": "expo/tsconfig.base"
+}

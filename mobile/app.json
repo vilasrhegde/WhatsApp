@@ -1,0 +1,55 @@
+{
+    "expo": {
+        "name": "WhatsApp Clone",
+        "slug": "whatsapp-clone",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "dark",
+        "splash": {
+            "image": "./assets/splash.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#111b21"
+        },
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.whatsappclone.app"
+        },
+        "android": {
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#111b21"
+            },
+            "package": "com.whatsappclone.app",
+            "googleServicesFile": "./google-services.json",
+            "permissions": [
+                "INTERNET",
+                "RECEIVE_BOOT_COMPLETED",
+                "VIBRATE"
+            ]
+        },
+        "web": {
+            "favicon": "./assets/favicon.png"
+        },
+        "plugins": [
+            [
+                "expo-notifications",
+                {
+                    "icon": "./assets/notification-icon.png",
+                    "color": "#00a884",
+                    "sounds": [
+                        "./assets/notification.wav"
+                    ]
+                }
+            ]
+        ],
+        "extra": {
+            "eas": {
+                "projectId": "your-project-id"
+            }
+        }
+    }
+}
